@@ -15,12 +15,12 @@
   <!-- Google Fonts untuk aksara sambung tipis dan artistik (Parisienne) -->
   <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
 </head>
 
 <body>
@@ -65,10 +65,7 @@
       <button data-page="expense" onclick="showPage('expense')"><i class="fa-solid fa-arrow-trend-down"></i> Pengeluaran Utama</button>
       <button data-page="expense_tracker" onclick="showPage('expense_tracker')"><i class="fa-solid fa-money-bill-transfer"></i> Pantau Pengeluaran</button>
       <button data-page="laporan_harian" onclick="showPage('laporan_harian')"><i class="fa-brands fa-whatsapp"></i> Laporan Harian</button>
-      <button data-page="attendance" onclick="showPage('attendance')"><i class="fa-solid fa-fingerprint"></i> Absensi</button>
-      <button data-page="payroll" onclick="showPage('payroll')"><i class="fa-solid fa-wallet"></i> Daftar Gaji</button>
       <button data-page="limbah" onclick="showPage('limbah')"><i class="fa-solid fa-recycle"></i> Penjualan Limbah</button>
-      <button data-page="karyawan" onclick="showPage('karyawan')"><i class="fa-solid fa-users-gear"></i> Manajemen Karyawan</button>
       <button data-page="settings" onclick="showPage('settings')"><i class="fa-solid fa-sliders"></i> Pengaturan Sistem</button>
       <button data-page="export_excel" onclick="showPage('export_excel')"><i class="fa-solid fa-file-excel"></i> Ekspor Laporan Excel</button>
     </div>
@@ -92,12 +89,6 @@
   <button class="b-nav-btn" data-page="laporan_harian" onclick="showPage('laporan_harian')" aria-label="Laporan Harian">
     <i class="fa-brands fa-whatsapp"></i>
   </button>
-  <button class="b-nav-btn" data-page="attendance" onclick="showPage('attendance')" aria-label="Absensi">
-    <i class="fa-solid fa-fingerprint"></i>
-  </button>
-  <button class="b-nav-btn" data-page="payroll" onclick="showPage('payroll')" aria-label="Gaji">
-    <i class="fa-solid fa-wallet"></i>
-  </button>
 </nav>
 
 <button class="fab-ai" onclick="showPage('aichat')" aria-label="Buka Asisten AI">
@@ -106,15 +97,15 @@
 
 <div id="toast" class="toast"></div>
 
-<script src="app.js?v=3.3"></script>
+<script defer src="app.js?v=3.3"></script>
 <!-- Fitur tambahan pengeluaran (auto-suggest, harga janggal, import Excel, draft). Harus SETELAH app.js -->
-<script src="fitur_pengeluaran.js?v=1.0"></script>
+<script defer src="fitur_pengeluaran.js?v=1.0"></script>
 <!-- Halaman Laporan Harian (bagikan ke WhatsApp). Harus SETELAH app.js -->
-<script src="fitur_laporan_harian.js?v=1.0"></script>
+<script defer src="fitur_laporan_harian.js?v=1.0"></script>
 <!-- Manajemen Karyawan (data karyawan dari Supabase). Harus SETELAH app.js -->
-<script src="fitur_karyawan.js?v=1.0"></script>
+<script defer src="fitur_karyawan.js?v=1.0"></script>
 <!-- Cetak slip gaji thermal (dialog cetak + Bluetooth langsung). Harus SETELAH app.js dan fitur_karyawan.js -->
-<script src="fitur_slip_thermal.js?v=1.2"></script>
+<script defer src="fitur_slip_thermal.js?v=1.2"></script>
 
 <script>
   if ('serviceWorker' in navigator) {
