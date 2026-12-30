@@ -1,0 +1,10 @@
+/* Tampilan ringan: tanpa blur, animasi, dan bayangan besar */
+*, *::before, *::after {
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  animation: none !important; transition: none !important;
+  box-shadow: none !important; text-shadow: none !important;
+}
+.sidebar, .bottom-nav, .mobile-header { background: #ffffff !important; border: 1px solid #e2e8f0 !important; }
+[data-theme="dark"] .sidebar, [data-theme="dark"] .bottom-nav, [data-theme="dark"] .mobile-header { background: #1c1c1e !important; border-color: #333 !important; }
+.panel, .card { border: 1px solid rgba(128,128,128,.25) !important; }
+.page-transition { opacity: 1 !important; transform: none !important; }
